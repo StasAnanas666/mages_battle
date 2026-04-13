@@ -1,3 +1,6 @@
+//* создан репозиторий проекта на github
+//https://github.com/StasAnanas666/mages_battle
+
 //класс действия
 class Action {
     constructor(actionName, damage, heal, mana, stamina, description) {
